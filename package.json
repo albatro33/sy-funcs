@@ -1,0 +1,79 @@
+{
+  "name": "sy-funcs",
+  "version": "1.1.0",
+  "description": "커링 기반 React 상태 업데이트 + Validation 훅 라이브러리. immutable.js 스타일의 편리함을 순수 JS 또는 Immer로 제공합니다.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "VALIDATION.md",
+    "AUTO_FOCUS_GUIDE.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build",
+    "playground": "cd playground && npm run dev"
+  },
+  "keywords": [
+    "react",
+    "hooks",
+    "state-management",
+    "currying",
+    "immutable",
+    "validation",
+    "form",
+    "useChange",
+    "useUpdate",
+    "setIn",
+    "immer",
+    "typescript",
+    "nested-objects",
+    "deep-update",
+    "form-validation"
+  ],
+  "author": "Albatro33 <cokujin518@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/albatro33/sy-funcs.git"
+  },
+  "homepage": "https://github.com/albatro33/sy-funcs#readme",
+  "bugs": {
+    "url": "https://github.com/albatro33/sy-funcs/issues"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "immer": ">=10.0.0"
+  },
+  "peerDependenciesMeta": {
+    "immer": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.1",
+    "immer": "^11.1.0",
+    "react": "^18.3.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  }
+}

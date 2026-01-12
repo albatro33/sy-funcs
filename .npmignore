@@ -1,0 +1,34 @@
+# Source files (빌드된 dist만 배포)
+src/
+playground/
+
+# Config files
+tsconfig.json
+tsup.config.ts
+.gitignore
+
+# Development
+node_modules/
+.vscode/
+.idea/
+
+# Tests
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Documentation (필요한 경우 제거)
+CONTRIBUTING.md
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
