@@ -1,5 +1,4 @@
 # sy-funcs
-<<<<<<< HEAD
 
 > 커링 기반 React 상태 업데이트 + Validation 훅 라이브러리
 
@@ -396,6 +395,3 @@ MIT
 ## 기여
 
 이슈와 PR은 언제나 환영합니다!
-=======
-sy custom functions
->>>>>>> 2435b9ae396aae96d5bd5b085fe2acc451b1343f
