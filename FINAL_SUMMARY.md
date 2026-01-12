@@ -1,4 +1,4 @@
-# sy-funcs v1.1.0 최종 완성 🎉
+# @albatro33/sy-funcs v1.1.0 최종 완성 🎉
 
 ## 프로젝트 개요
 
@@ -161,10 +161,10 @@ npm publish
 ### 3. 다른 프로젝트에서 사용
 
 ```bash
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 
 # Immer 사용 시
-npm install sy-funcs immer
+npm install @albatro33/sy-funcs immer
 ```
 
 ---
@@ -298,11 +298,11 @@ npm publish
 **다음 프로젝트에서 사용:**
 
 ```bash
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 ```
 
 ```tsx
-import { useChange, validators } from 'sy-funcs';
+import { useChange, validators } from '@albatro33/sy-funcs';
 // 즐기세요! 🚀
 ```
 

@@ -1,6 +1,6 @@
 # Validation 가이드
 
-`sy-funcs`의 validation 기능은 경로 기반으로 폼 검증을 쉽게 처리할 수 있게 해줍니다.
+`@albatro33/sy-funcs`의 validation 기능은 경로 기반으로 폼 검증을 쉽게 처리할 수 있게 해줍니다.
 
 ## 목차
 
@@ -19,7 +19,7 @@
 
 ```tsx
 import { useState } from 'react';
-import { useValidatedChange, validators } from 'sy-funcs';
+import { useValidatedChange, validators } from '@albatro33/sy-funcs';
 
 function SignupForm() {
   const [state, setState] = useState({
@@ -163,7 +163,7 @@ validators.integer('정수를 입력하세요')
 
 ```tsx
 import { useState } from 'react';
-import { useValidation, validators } from 'sy-funcs';
+import { useValidation, validators } from '@albatro33/sy-funcs';
 
 function MyForm() {
   const [state, setState] = useState({
@@ -271,7 +271,7 @@ const handleSubmit = () => {
 
 ```tsx
 import { useState } from 'react';
-import { useValidatedChange, validators } from 'sy-funcs';
+import { useValidatedChange, validators } from '@albatro33/sy-funcs';
 
 function SignupForm() {
   const [state, setState] = useState({
@@ -371,7 +371,7 @@ validators.custom(
 ### 직접 ValidatorFn 작성
 
 ```typescript
-import { ValidatorFn } from 'sy-funcs';
+import { ValidatorFn } from '@albatro33/sy-funcs';
 
 const customValidator: ValidatorFn = (value, fullState) => {
   // 검증 로직
@@ -399,7 +399,7 @@ const customValidator: ValidatorFn = (value, fullState) => {
 
 ```tsx
 import { useState } from 'react';
-import { useValidatedChange, validators } from 'sy-funcs';
+import { useValidatedChange, validators } from '@albatro33/sy-funcs';
 
 function SignupForm() {
   const [state, setState] = useState({
@@ -573,7 +573,7 @@ function SignupForm() {
 
 ```tsx
 import { useState } from 'react';
-import { useChange, useValidation, validators } from 'sy-funcs';
+import { useChange, useValidation, validators } from '@albatro33/sy-funcs';
 
 function DynamicForm() {
   const [state, setState] = useState({

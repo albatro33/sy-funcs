@@ -6,7 +6,7 @@ my-hooks-lib에 기여해주셔서 감사합니다! 🎉
 
 1. 저장소를 포크하고 클론합니다:
 ```bash
-git clone https://github.com/yourusername/my-hooks-lib.git
+git clone https://github.com/albatro33/sy-funcs.git
 cd my-hooks-lib
 ```
 

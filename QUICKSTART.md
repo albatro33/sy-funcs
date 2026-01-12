@@ -5,20 +5,20 @@
 ### 1. 설치
 
 ```bash
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 ```
 
 Immer를 사용하려면:
 
 ```bash
-npm install sy-funcs immer
+npm install @albatro33/sy-funcs immer
 ```
 
 ### 2. 첫 번째 예제
 
 ```tsx
 import { useState } from 'react';
-import { useChange } from 'sy-funcs';
+import { useChange } from '@albatro33/sy-funcs';
 
 function App() {
   const [user, setUser] = useState({
@@ -131,7 +131,7 @@ const handleUpdate = useUpdate(setState);
 ### useChangeImmer / useUpdateImmer - Immer 버전
 
 ```tsx
-import { useChangeImmer } from 'sy-funcs';
+import { useChangeImmer } from '@albatro33/sy-funcs';
 const handleChange = useChangeImmer(setState);
 ```
 
@@ -170,7 +170,7 @@ const handleAgeChange = (e) => {
 };
 ```
 
-### After (sy-funcs)
+### After (@albatro33/sy-funcs)
 
 ```tsx
 // 😍 간단하고 명확함

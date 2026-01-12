@@ -18,7 +18,7 @@
 
 ```tsx
 import { useState } from 'react';
-import { useChange } from 'sy-funcs';
+import { useChange } from '@albatro33/sy-funcs';
 
 function BasicForm() {
   const [formData, setFormData] = useState({
@@ -57,7 +57,7 @@ function BasicForm() {
 
 ```tsx
 import { useState } from 'react';
-import { useChange } from 'sy-funcs';
+import { useChange } from '@albatro33/sy-funcs';
 
 function NestedForm() {
   const [state, setState] = useState({
@@ -115,7 +115,7 @@ function NestedForm() {
 
 ```tsx
 import { useState } from 'react';
-import { useChange, useUpdate } from 'sy-funcs';
+import { useChange, useUpdate } from '@albatro33/sy-funcs';
 
 function TodoApp() {
   const [state, setState] = useState({
@@ -187,7 +187,7 @@ function TodoApp() {
 
 ```tsx
 import { useState } from 'react';
-import { useUpdate } from 'sy-funcs';
+import { useUpdate } from '@albatro33/sy-funcs';
 
 function Counter() {
   const [state, setState] = useState({
@@ -241,7 +241,7 @@ function Counter() {
 
 ```tsx
 import { useState } from 'react';
-import { useChange, ValueExtractor } from 'sy-funcs';
+import { useChange, ValueExtractor } from '@albatro33/sy-funcs';
 
 // 소문자만 허용하는 추출기
 const lowercaseExtractor: ValueExtractor = (e) => {
@@ -296,7 +296,7 @@ function CustomExtractorForm() {
 
 ```tsx
 import { useState } from 'react';
-import { useChangeImmer, useUpdateImmer } from 'sy-funcs';
+import { useChangeImmer, useUpdateImmer } from '@albatro33/sy-funcs';
 
 function ImmerExample() {
   const [state, setState] = useState({
@@ -371,7 +371,7 @@ function ImmerExample() {
 
 ```tsx
 import { useState } from 'react';
-import { useChange } from 'sy-funcs';
+import { useChange } from '@albatro33/sy-funcs';
 
 function ReusableHandlers() {
   const [formData, setFormData] = useState({
@@ -403,7 +403,7 @@ function ReusableHandlers() {
 
 ```tsx
 import { useState } from 'react';
-import { useChange } from 'sy-funcs';
+import { useChange } from '@albatro33/sy-funcs';
 
 function DynamicPath() {
   const [state, setState] = useState({
@@ -434,7 +434,7 @@ function DynamicPath() {
 
 ```tsx
 import { useState } from 'react';
-import { useChange, setIn, getIn } from 'sy-funcs';
+import { useChange, setIn, getIn } from '@albatro33/sy-funcs';
 
 function CombinedExample() {
   const [state, setState] = useState({

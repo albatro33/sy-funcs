@@ -1,8 +1,8 @@
-# sy-funcs 개발 가이드
+# @albatro33/sy-funcs 개발 가이드
 
 ## 프로젝트 개요
 
-`sy-funcs`는 React에서 깊은 객체/배열 상태를 쉽게 업데이트할 수 있는 커링 기반 훅 라이브러리입니다.
+`@albatro33/sy-funcs`는 React에서 깊은 객체/배열 상태를 쉽게 업데이트할 수 있는 커링 기반 훅 라이브러리입니다.
 
 immutable.js의 `setIn` 메서드처럼 편리하게 사용할 수 있으면서도, 외부 의존성 없이 순수 JavaScript로 동작하거나 Immer를 선택적으로 사용할 수 있습니다.
 
@@ -335,7 +335,7 @@ const handleComplex = useChangeImmer(setComplexState);
 ### 단위 테스트 예시
 
 ```typescript
-import { setIn, getIn, updateIn } from 'sy-funcs';
+import { setIn, getIn, updateIn } from '@albatro33/sy-funcs';
 
 describe('setIn', () => {
   it('should update nested object', () => {

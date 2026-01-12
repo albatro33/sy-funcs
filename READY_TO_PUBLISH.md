@@ -3,13 +3,13 @@
 ## ✅ 최종 상태
 
 ### 📦 Package 정보
-- **이름**: `sy-funcs`
+- **이름**: `@albatro33/sy-funcs`
 - **버전**: `1.1.0`
 - **번들 크기**: 
   - ESM: 6.54 KB (minified)
   - CJS: 6.74 KB (minified)
   - gzip 예상: ~2-3 KB
-- **저장소**: https://github.com/albatro33/sy-funcs
+- **저장소**: https://github.com/albatro33/@albatro33/sy-funcs
 
 ### ✅ 의존성 정리 완료
 
@@ -70,10 +70,10 @@ npm publish
 
 ```bash
 # npm 페이지
-https://www.npmjs.com/package/sy-funcs
+https://www.npmjs.com/package/@albatro33/sy-funcs
 
 # 설치 테스트
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 ```
 
 ---
@@ -83,7 +83,7 @@ npm install sy-funcs
 다음 파일들이 npm에 배포됩니다:
 
 ```
-sy-funcs/
+@albatro33/sy-funcs/
 ├── dist/
 │   ├── index.js        (CJS, 6.74 KB)
 │   ├── index.mjs       (ESM, 6.54 KB)
@@ -115,9 +115,9 @@ git push origin v1.1.0
 ```
 
 GitHub에서 Release 작성:
-- https://github.com/albatro33/sy-funcs/releases/new
+- https://github.com/albatro33/@albatro33/sy-funcs/releases/new
 - Tag: v1.1.0
-- Title: `sy-funcs v1.1.0 - 커링 기반 상태 업데이트 + Validation`
+- Title: `@albatro33/sy-funcs v1.1.0 - 커링 기반 상태 업데이트 + Validation`
 - Description: CHANGELOG.md 내용 복사
 
 ### 2. 다른 프로젝트에서 사용
@@ -125,11 +125,11 @@ GitHub에서 Release 작성:
 ```bash
 # blog 프로젝트에서
 cd c:\Codes\blog
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 ```
 
 ```tsx
-import { useChange, validators } from 'sy-funcs';
+import { useChange, validators } from '@albatro33/sy-funcs';
 ```
 
 ### 3. Playground 데모 링크
@@ -150,7 +150,7 @@ GitHub README에 추가:
 ---
 
 **패키지 정보:**
-- npm: https://www.npmjs.com/package/sy-funcs (배포 후)
-- GitHub: https://github.com/albatro33/sy-funcs
+- npm: https://www.npmjs.com/package/@albatro33/sy-funcs (배포 후)
+- GitHub: https://github.com/albatro33/@albatro33/sy-funcs
 - 버전: 1.1.0
 - 라이선스: MIT

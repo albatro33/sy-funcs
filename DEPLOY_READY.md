@@ -68,9 +68,9 @@ npm에 배포될 파일:
 
 ```json
 {
-  "author": "Your Name <your.email@example.com>",  // ⚠️ 변경 필요!
+  "author": "Albatro33<cokujin518@gmail.com>",  // ⚠️ 변경 필요!
   "repository": {
-    "url": "https://github.com/yourusername/my-hooks-lib"  // ⚠️ 변경 필요!
+    "url": "https://github.com/albatro33/sy-funcs.git"  // ⚠️ 변경 필요!
   }
 }
 ```
@@ -85,7 +85,7 @@ npm login
 npm publish
 
 # 3. 배포 확인
-https://www.npmjs.com/package/sy-funcs
+https://www.npmjs.com/package/@albatro33/sy-funcs
 ```
 
 ---
@@ -127,11 +127,12 @@ https://www.npmjs.com/package/sy-funcs
 **사용:**
 
 ```bash
-npm install sy-funcs
+npm install @albatro33/sy-funcs
+yarn add @albatro33/sy-funcs
 ```
 
 ```tsx
-import { useChange, validators } from 'sy-funcs';
+import { useChange, validators } from '@albatro33/sy-funcs';
 // 즐기세요! 🚀
 ```
 

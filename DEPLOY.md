@@ -60,10 +60,10 @@ npm publish
 
 ```bash
 # npm에서 확인
-https://www.npmjs.com/package/sy-funcs
+https://www.npmjs.com/package/@albatro33/sy-funcs
 
 # 설치 테스트
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 ```
 
 ### 6️⃣ GitHub Release
@@ -75,7 +75,7 @@ git push origin v1.1.0
 
 https://github.com/albatro33/sy-funcs/releases/new 에서:
 - Tag: `v1.1.0`
-- Title: `sy-funcs v1.1.0 - 커링 기반 상태 업데이트 + Validation`
+- Title: `@albatro33/sy-funcs v1.1.0 - 커링 기반 상태 업데이트 + Validation`
 - Description: CHANGELOG.md 내용 복사
 
 ---
@@ -118,7 +118,7 @@ npm install sy-funcs
 ```
 
 ```tsx
-import { useChange, validators } from 'sy-funcs';
+import { useChange, validators } from '@albatro33/sy-funcs';
 
 function MyComponent() {
   const [state, setState] = useState({});

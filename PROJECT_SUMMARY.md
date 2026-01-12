@@ -1,4 +1,4 @@
-# sy-funcs 프로젝트 요약
+# @albatro33/sy-funcs 프로젝트 요약
 
 ## 프로젝트 완료 ✅
 
@@ -83,10 +83,10 @@ const handleUpdate = useUpdate(setState);
 
 ```tsx
 // 순수 JavaScript
-import { useChange } from 'sy-funcs';
+import { useChange } from '@albatro33/sy-funcs';
 
 // Immer 사용
-import { useChangeImmer } from 'sy-funcs';
+import { useChangeImmer } from '@albatro33/sy-funcs';
 ```
 
 ---
@@ -204,7 +204,7 @@ const handleNameChange = (e) => {
 - 😰 읽기 어려움
 - 😰 재사용 불가능
 
-### After (sy-funcs)
+### After (@albatro33/sy-funcs)
 
 ```tsx
 const handleChange = useChange(setState);
@@ -296,10 +296,10 @@ npm publish
 
 ```bash
 # 설치
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 
 # 사용
-import { useChange } from 'sy-funcs';
+import { useChange } from '@albatro33/sy-funcs';
 ```
 
 ---
@@ -336,6 +336,6 @@ import { useChange } from 'sy-funcs';
 이제 프로젝트에서 바로 사용할 수 있습니다! 🚀
 
 **시작하기:**
-1. `npm install sy-funcs`
-2. `import { useChange } from 'sy-funcs'`
+1. `npm install @albatro33/sy-funcs`
+2. `import { useChange } from '@albatro33/sy-funcs'`
 3. 즐기세요! 😄

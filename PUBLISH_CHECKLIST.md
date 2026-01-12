@@ -23,7 +23,7 @@
 
 ### ✅ 3. package.json 설정
 
-- [x] name: `sy-funcs`
+- [x] name: `@albatro33/sy-funcs`
 - [x] version: `1.1.0`
 - [x] description 업데이트
 - [x] keywords 업데이트
@@ -95,10 +95,10 @@ npm publish
 
 ```bash
 # npm 페이지 확인
-https://www.npmjs.com/package/sy-funcs
+https://www.npmjs.com/package/@albatro33/sy-funcs
 
 # 설치 테스트
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 ```
 
 ---
@@ -114,15 +114,15 @@ git push origin v1.1.0
 
 GitHub에서 Release 작성:
 - Tag: v1.1.0
-- Title: sy-funcs v1.1.0 - 커링 기반 상태 업데이트 + Validation
+- Title: @albatro33/sy-funcs v1.1.0 - 커링 기반 상태 업데이트 + Validation
 - Description: CHANGELOG.md 내용 복사
 
 ### 2. README 뱃지 추가 (선택)
 
 ```markdown
-![npm version](https://img.shields.io/npm/v/sy-funcs)
-![bundle size](https://img.shields.io/bundlephobia/minzip/sy-funcs)
-![license](https://img.shields.io/npm/l/sy-funcs)
+![npm version](https://img.shields.io/npm/v/@albatro33/sy-funcs)
+![bundle size](https://img.shields.io/bundlephobia/minzip/@albatro33/sy-funcs)
+![license](https://img.shields.io/npm/l/@albatro33/sy-funcs)
 ```
 
 ### 3. 홍보 (선택)
@@ -138,7 +138,7 @@ GitHub에서 Release 작성:
 ```bash
 # 다른 프로젝트에서 사용
 cd c:\Codes\blog
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 
 # 또는 로컬 테스트
 npm install ../my-hooks-lib

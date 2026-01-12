@@ -1,4 +1,4 @@
-# sy-funcs
+# @albatro33/sy-funcs
 
 > 커링 기반 React 상태 업데이트 + Validation 훅 라이브러리
 
@@ -6,16 +6,16 @@ React에서 깊은 객체/배열의 상태를 쉽게 업데이트할 수 있는 
 
 immutable.js의 `setIn`과 같은 편리함을 순수 JavaScript 또는 Immer로 제공합니다.
 
-[![npm version](https://img.shields.io/npm/v/sy-funcs)](https://www.npmjs.com/package/sy-funcs)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/sy-funcs)](https://bundlephobia.com/package/sy-funcs)
-[![license](https://img.shields.io/npm/l/sy-funcs)](https://github.com/yourusername/my-hooks-lib/blob/main/LICENSE)
+[![npm version](https://img.shields.io/npm/v/@albatro33/sy-funcs)](https://www.npmjs.com/package/@albatro33/sy-funcs)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@albatro33/sy-funcs)](https://bundlephobia.com/package/@albatro33/sy-funcs)
+[![license](https://img.shields.io/npm/l/@albatro33/sy-funcs)](https://github.com/yourusername/my-hooks-lib/blob/main/LICENSE)
 
 ## 설치
 
 ```bash
-npm install sy-funcs
+npm install @albatro33/sy-funcs
 # or
-yarn add sy-funcs
+yarn add @albatro33/sy-funcs
 ```
 
 > **참고**: Immer 버전의 훅을 사용하려면 `immer`를 별도로 설치해야 합니다.
@@ -39,7 +39,7 @@ npm install immer
 
 ```tsx
 import { useState } from 'react';
-import { useChange } from 'sy-funcs';
+import { useChange } from '@albatro33/sy-funcs';
 
 function UserForm() {
   const [state, setState] = useState({
@@ -80,7 +80,7 @@ function UserForm() {
 
 ```tsx
 import { useState } from 'react';
-import { useChange, useUpdate } from 'sy-funcs';
+import { useChange, useUpdate } from '@albatro33/sy-funcs';
 
 function TodoList() {
   const [state, setState] = useState({
@@ -126,7 +126,7 @@ function TodoList() {
 
 ```tsx
 import { useState } from 'react';
-import { useChangeImmer } from 'sy-funcs';
+import { useChangeImmer } from '@albatro33/sy-funcs';
 
 function App() {
   const [state, setState] = useState({
@@ -167,7 +167,7 @@ function App() {
 
 ```tsx
 import { useState } from 'react';
-import { useUpdate } from 'sy-funcs';
+import { useUpdate } from '@albatro33/sy-funcs';
 
 function Counter() {
   const [state, setState] = useState({ count: 0 });
@@ -191,7 +191,7 @@ function Counter() {
 
 ```tsx
 import { useState } from 'react';
-import { useValidatedChange, validators } from 'sy-funcs';
+import { useValidatedChange, validators } from '@albatro33/sy-funcs';
 
 function SignupForm() {
   const [state, setState] = useState({ email: '', password: '' });
@@ -335,9 +335,9 @@ interface SetInOptions {
 type Setter<T> = (updater: T | ((prev: T) => T)) => void;
 ```
 
-## 왜 sy-funcs인가?
+## 왜 @albatro33/sy-funcs인가?
 
-### Before (without sy-funcs)
+### Before (without @albatro33/sy-funcs)
 
 ```tsx
 // 😰 복잡하고 반복적인 코드
@@ -368,7 +368,7 @@ const handleAgeChange = (e) => {
 };
 ```
 
-### After (with sy-funcs)
+### After (with @albatro33/sy-funcs)
 
 ```tsx
 // 😍 간결하고 재사용 가능한 코드
@@ -380,7 +380,7 @@ const handleChange = useChange(setState);
 
 ## 비교
 
-| 기능 | sy-funcs | immer + useState | 순수 JS |
+| 기능 | @albatro33/sy-funcs | immer + useState | 순수 JS |
 |------|----------|------------------|---------|
 | 커링 문법 | ✅ | ❌ | ❌ |
 | 코드 간결성 | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐ |
